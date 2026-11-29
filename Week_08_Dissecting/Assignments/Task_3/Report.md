@@ -1,0 +1,3 @@
+# Task 3 – How the AGENTS.md file was created
+
+GitHub Copilot in VS Code has a built-in `/init` command that scans the repository and generates `AGENTS.md`. When I ran `/init` on its own, Copilot treated the Week 6 project as the base of the whole repository and described every task as if it built on it. I re-ran `/init` and stated in the prompt that each week and each task is an independent assignment and should be handled separately. The resulting `AGENTS.md` correctly describes each week separately.

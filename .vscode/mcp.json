@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "course-tools": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["Week_08_Dissecting/Assignments/Task_7/server.py"]
+    }
+  }
+}

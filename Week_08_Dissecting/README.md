@@ -1,0 +1,1 @@
+All files needed for Tasks are in their perspective folders, or if repository wide, are listed in ``Report.md`` in Task 9.
